@@ -22,6 +22,7 @@
     "dev",
     "release"
   ],
+  "maturity": "beta",
   "versions_provider": "tags",
   "repository": {
     "url": "https://github.com/mooniak/yaldevi-font",
