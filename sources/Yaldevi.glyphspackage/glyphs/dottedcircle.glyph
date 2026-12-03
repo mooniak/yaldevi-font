@@ -4,24 +4,24 @@ layers = (
 {
 anchors = (
 {
-name = MatraIi;
-position = "{374, 608}";
-},
-{
 name = bottom;
 position = "{374, -28}";
+},
+{
+name = iisign;
+position = "{374, 608}";
 },
 {
 name = ogonek;
 position = "{374, -28}";
 },
 {
-name = tm_halant;
-position = "{374, 733}";
-},
-{
 name = top;
 position = "{374, 673}";
+},
+{
+name = virama;
+position = "{374, 733}";
 }
 );
 layerId = "6114C541-D024-4A3E-9713-6FAF49EAB318";
@@ -236,24 +236,24 @@ width = 748;
 {
 anchors = (
 {
-name = MatraIi;
-position = "{358, 608}";
-},
-{
 name = bottom;
 position = "{358, 0}";
+},
+{
+name = iisign;
+position = "{358, 608}";
 },
 {
 name = ogonek;
 position = "{358, 0}";
 },
 {
-name = tm_halant;
-position = "{358, 699}";
-},
-{
 name = top;
 position = "{358, 645}";
+},
+{
+name = virama;
+position = "{358, 699}";
 }
 );
 layerId = "CC11FE7D-5FF0-4B40-9597-DFC61EB94F41";
